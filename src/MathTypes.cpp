@@ -22,14 +22,14 @@ float3::float3(const int3& values) {
 // =====================================================
 
 int radToDegree(float angles_rad) {
-    return int(angles_rad * 180.0 / M_PI);
+    return lround(angles_rad * 180.0 / M_PI);
 }
 
 int3 radToDegree(float3 angles_rad) {
     return {
-        int(angles_rad.coxa * 180.0 / M_PI),
-        int(angles_rad.femur * 180.0 / M_PI),
-        int(angles_rad.tibia * 180.0 / M_PI)
+        (int)lround(angles_rad.coxa * 180.0 / M_PI),
+        (int)lround(angles_rad.femur * 180.0 / M_PI),
+        (int)lround(angles_rad.tibia * 180.0 / M_PI)
     };
 }
 
